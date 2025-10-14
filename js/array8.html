@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let products = [
+        { name: "Laptop", category: "electronics", price: 999 },
+        { name: "Headphones", category: "electronics", price: 49 },
+        { name: "Keyboard", category: "electronics", price: 29 },
+        { name: "Shoes", category: "clothing", price: 79 },
+        { name: "T-shirt", category: "clothing", price: 19 },
+      ];
+      let cheapElectronics = products.filter(
+        (product) =>
+          (product.category === "electronics") & (product.price < 100)
+      );
+
+      console.log(cheapElectronics);
+    </script>
+  </body>
+</html>

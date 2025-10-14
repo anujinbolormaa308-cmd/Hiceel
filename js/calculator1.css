@@ -1,0 +1,133 @@
+:root {
+  --bg: #f5f5f6;
+  --outer: #ffb6da;
+  --face: #ffc7e6;
+  --key1: #f09fcf;
+  --key2: #ffd0e8;
+  --key3: #d86aa7;
+  --enter: #ff537a;
+  --shadow: rgba(0, 0, 0, 0.12);
+  --radius: 18px;
+  --font: "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  font-family: var(--font);
+}
+
+.calculator {
+  width: 320px;
+  background: linear-gradient(180deg, var(--outer) 0%, #ff99d1 100%);
+  border-radius: 24px;
+  padding: 18px;
+  box-shadow: 0 8px 18px var(--shadow);
+  box-sizing: border-box;
+}
+
+.calc-inner {
+  background: var(--face);
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.display {
+  height: 72px;
+  background: linear-gradient(180deg, #e9e2e6, #d9cfd6);
+  border-radius: 12px;
+  margin-bottom: 12px;
+  padding: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  font-size: 24px;
+  color: #6b4865;
+  position: relative;
+  overflow: hidden;
+}
+
+.display::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 14px;
+  width: 56%;
+  height: 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.6),
+    rgba(255, 255, 255, 0.05)
+  );
+  transform: skewX(-20deg);
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 10px;
+  font-size: 16px;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+.key-fn {
+  background: var(--key3);
+  color: white;
+}
+.key-num {
+  background: var(--key2);
+  color: #6d2a55;
+}
+.key-op {
+  background: var(--key1);
+  color: #5c1640;
+}
+.key-enter {
+  background: var(--enter);
+  color: white;
+  grid-row: span 2;
+  align-self: stretch;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+  .calculator {
+    width: 92%;
+    padding: 12px;
+  }
+  .display {
+    height: 64px;
+    font-size: 20px;
+  }
+  button {
+    padding: 10px 8px;
+    font-size: 15px;
+    border-radius: 10px;
+  }
+}

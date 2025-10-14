@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let people = [
+        { name: "Alice", age: 25 },
+        { name: "Bob", age: 35 },
+        { name: "Charlie", age: 40 },
+        { name: "Dave", age: 28 },
+      ];
+      let over30 = people
+        .filter((person) => person.age > 30)
+        .map((person) => person.name);
+
+      console.log(over30);
+    </script>
+  </body>
+</html>

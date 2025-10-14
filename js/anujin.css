@@ -1,0 +1,75 @@
+body {
+  background-color: #0a0f1a;
+  font-family: "Orbitron", sans-serif;
+  color: #b8d4ff;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  border: 1px solid #1f3b63;
+  background: rgba(20, 40, 70, 0.4);
+  padding: 20px;
+  box-shadow: 0 0 15px #00aaff;
+}
+
+h1 {
+  text-align: center;
+  color: #00bfff;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile img {
+  width: 180px;
+  border: 2px solid #00bfff;
+  border-radius: 5px;
+}
+
+.info {
+  flex: 1;
+}
+
+.info p {
+  margin: 5px 0;
+}
+
+.section {
+  margin-top: 25px;
+  border-top: 1px solid #00bfff;
+  padding-top: 15px;
+}
+
+.fingerprint,
+.news,
+.alert {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.fingerprint img {
+  width: 150px;
+  filter: brightness(1.5);
+}
+
+.news img {
+  width: 250px;
+  border: 2px solid #00bfff;
+}
+
+.alert img {
+  width: 100px;
+  animation: blink 1.2s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0.3;
+  }
+}

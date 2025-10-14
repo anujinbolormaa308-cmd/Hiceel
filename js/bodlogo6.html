@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let students = [
+        { name: "Ariunaa", score: 75 },
+        { name: "Munkh", score: 82 },
+        { name: "Bolor", score: 90 },
+        { name: "Tugs", score: 68 },
+      ];
+
+      let topStudents = students.filter((s) => s.score > 80).map((s) => s.name);
+
+      console.log(topStudents);
+    </script>
+  </body>
+</html>

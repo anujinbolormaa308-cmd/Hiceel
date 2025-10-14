@@ -1,0 +1,76 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #8bcce35f, #025b5f);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.weather-app {
+  background: #beddeed9;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  width: 400px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 10px;
+  width: 65%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4facfe;
+  color: white;
+  cursor: pointer;
+}
+
+.weather-result img {
+  width: 80px;
+}
+
+.forecast {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.day {
+  background: #f3f3f3;
+  padding: 10px;
+  border-radius: 10px;
+  width: 18%;
+}
+#modeToggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.3s;
+}
+
+#modeToggle:hover {
+  transform: rotate(20deg);
+}
+
+body.dark {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}

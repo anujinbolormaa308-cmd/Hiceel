@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="calculator1.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="calc-inner">
+        <div class="display" id="display">0</div>
+
+        <div class="keys">
+          <button class="key-fn">AC</button>
+          <button class="key-fn">±</button>
+          <button class="key-fn">%</button>
+          <button class="key-op">÷</button>
+
+          <button class="key-num">7</button>
+          <button class="key-num">8</button>
+          <button class="key-num">9</button>
+          <button class="key-op">×</button>
+
+          <button class="key-num">4</button>
+          <button class="key-num">5</button>
+          <button class="key-num">6</button>
+          <button class="key-op">−</button>
+
+          <button class="key-num">1</button>
+          <button class="key-num">2</button>
+          <button class="key-num">3</button>
+          <button class="key-op">+</button>
+
+          <button class="key-num zero">0</button>
+          <button class="key-num">.</button>
+          <button class="key-enter">=</button>
+        </div>
+      </div>
+    </div>
+    <script>
+      const display = document.getElementById("display");
+      const buttons = document.querySelectorAll("button");
+
+      let currentInput = "";
+
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const value = button.textContent;
+
+          if (value === "=") {
+            try {
+              currentInput = eval(currentInput).toString();
+            } catch {
+              currentInput = "Error";
+            }
+          } else {
+            if (currentInput === "Error") currentInput = "";
+            currentInput += value;
+          }
+
+          display.textContent = currentInput;
+        });
+      });
+    </script>
+  </body>
+</html>

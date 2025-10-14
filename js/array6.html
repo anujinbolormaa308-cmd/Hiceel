@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let students = [
+        { name: " Alice", age: 20, grades: [70, 80, 90] },
+        { name: "bob", age: 22, grades: [60, 65, 70] },
+        { name: "charlie", age: 23, grades: [80, 85, 90] },
+        { name: " dave", age: 21, grades: [50, 60, 55] },
+      ];
+      let goodStudents = students
+        .filter((student) => {
+          let avg =
+            student.grades.reduce((a, b) => a + b, 0) / student.grades.length;
+          return avg > 75;
+        })
+        .map((student) => student.name);
+
+      console.log(goodStudents);
+    </script>
+  </body>
+</html>
