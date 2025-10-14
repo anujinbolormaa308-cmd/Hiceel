@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="mn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Keyboard Tulgalt</title>
+    <link rel="stylesheet" href="game2.css" />
+  </head>
+  <body>
+    <div class="top">
+      <div id="leftScore" class="score">0</div>
+      <button id="resetBtn" class="reset">RESET</button>
+      <div id="rightScore" class="score">0</div>
+    </div>
+
+    <div class="arena">
+      <div id="leftSide" class="side">
+        <div id="leftFill" class="fill"></div>
+      </div>
+      <div id="rightSide" class="side">
+        <div id="rightFill" class="fill"></div>
+      </div>
+    </div>
+
+    <div id="winnerOverlay" class="overlay hidden">
+      <div class="winnerBox">
+        <div id="winnerText" class="winnerText">WINNER</div>
+        <button id="closeWinner" class="smallBtn">OK</button>
+      </div>
+    </div>
+
+    <script src="game2.js"></script>
+  </body>
+</html>
